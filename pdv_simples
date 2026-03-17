@@ -1,0 +1,26 @@
+condicao = 0
+soma = 0.0
+
+while True :
+    try:
+        produto = input('Digite o nome do produto: ').capitalize().strip()
+        preco = float(input('Digite o preço do produto: '))
+        condicao = condicao + 1
+        soma = soma + preco
+        print(f'Subtotal: {soma} Quantidade: {condicao}')
+
+        c = input('Você deseja continuar ? (S) (N): ').upper().strip()
+
+        if c == 'S':
+            continue
+
+        elif c == 'N':
+            print('Encerrando sistema!')
+            break
+
+        else:
+            print("Opção invalida!")
+    
+    except ValueError:
+        print('Erro, por favor digite um preço válido (númerico)!')
+        continue
